@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />ALOK TALUKDER
+</p>
+
+---
+
 <p align="center">
   <img src="./assets/banner.png" alt="Alok Talukder" width="100%" />
 </p>
