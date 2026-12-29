@@ -1,6 +1,5 @@
-<!-- Banner Photo / Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Alok%20Talukder&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20CSE%20Student%20%7C%20Linux%20%26%20Arduino&descAlignY=60&descSize=18" alt="Alok Talukder Banner" width="100%" />
+  <img src="./assets/banner.png" alt="Alok Talukder" width="100%" />
 </p>
 
 <p align="center">
