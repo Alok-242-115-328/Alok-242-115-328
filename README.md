@@ -10,12 +10,6 @@
 ---
 
 <p align="center">
-  <img src="./assets/rain-header.svg" alt="ALOK TALUKDER" width="100%" />
-</p>
-
----
-
-<p align="center">
   <img src="./assets/banner.png" alt="Alok Talukder" width="100%" />
 </p>
 
